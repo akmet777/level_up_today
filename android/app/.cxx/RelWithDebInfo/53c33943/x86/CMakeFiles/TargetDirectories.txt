@@ -1,0 +1,2 @@
+C:/Users/AKMET/Desktop/new start as developer/the_system_app/android/app/.cxx/RelWithDebInfo/53c33943/x86/CMakeFiles/edit_cache.dir
+C:/Users/AKMET/Desktop/new start as developer/the_system_app/android/app/.cxx/RelWithDebInfo/53c33943/x86/CMakeFiles/rebuild_cache.dir

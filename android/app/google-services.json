@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "112082369014",
+    "project_id": "level-up-today",
+    "storage_bucket": "level-up-today.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:112082369014:android:0a91ee0780647cea5befd7",
+        "android_client_info": {
+          "package_name": "com.example.the_system_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "112082369014-jmvjntrtilmhhrj96du3vc5k9e2sunq0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsxHIeME33-VbBU_cadcV5zukCNMFSKNo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "112082369014-jmvjntrtilmhhrj96du3vc5k9e2sunq0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "112082369014-20heekq6ltan10rrjp10add3hmt8tspp.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.theSystemApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
